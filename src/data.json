@@ -199,7 +199,7 @@
     {
       "id": 1,
       "name": "WMS - Warehouse Management System",
-      "description": "WMAS is a comprehensive warehouse management system that streamlines inventory control, order fulfillment, and logistics operations for businesses of all sizes.",
+      "description": "WMS is a comprehensive warehouse management system that streamlines inventory control, order fulfillment, and logistics operations for businesses of all sizes.",
       "technology": "Blazor, .NET Core, SQL Server",
       "githubLink": "",
       "startDate": "2026-04-23",
