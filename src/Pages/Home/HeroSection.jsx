@@ -50,7 +50,7 @@ export default function HeroSection() {
               <strong>{user.birthDay}</strong>
             </p>
             <p className="mb-2">
-              <span className="text-info fw-semibold">TKSolution</span>
+              <span className="text-info fw-semibold">TKSolution</span> |{" "}
               <span className="text-info fw-semibold">Kyanon Digital</span>
             </p>
             <p className="mb-2 text-light">

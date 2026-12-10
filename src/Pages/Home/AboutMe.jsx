@@ -52,7 +52,7 @@ export default function AboutMe() {
               <p>
                 With a solid foundation in <strong>C#</strong>, <strong>ASP.NET</strong>, <strong>Java</strong> and{" "}
                 <strong>Spring Boot</strong>, I focus on backend development and
-                API design, working with <strong>SQL Server</strong>,<strong>MySQL</strong> and <strong>MongoDB</strong> to manage
+                API design, working with <strong>SQL Server</strong>, <strong>MySQL</strong> and <strong>MongoDB</strong> to manage
                 databases effectively and securely.
               </p>
               <p>

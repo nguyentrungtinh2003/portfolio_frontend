@@ -107,7 +107,7 @@
     {
       "id": 14,
       "name": "Git",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/3840px-Git_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "level": "BEGINNER"
     },
     {
@@ -210,7 +210,7 @@
         {
           "id": 1,
           "name": "Blazor",
-          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
+          "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
           "level": "BEGINNER"
         },
         {
