@@ -35,7 +35,7 @@
     {
       "id": 3,
       "name": "JavaScript",
-      "img": "https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Emblem.png",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "level": "BEGINNER"
     },
     {
@@ -65,7 +65,7 @@
     {
       "id": 8,
       "name": "JWT",
-      "img": "http://ordina-jworks.github.io/img/JWT/jwt-logo.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipVd4l6gqXHWruONT1QT9-kCTj37WE5T6GTawANmLCs7NlpVT1IZsLZg&s=10",
       "level": "BEGINNER"
     },
     {
@@ -77,7 +77,7 @@
     {
       "id": 10,
       "name": "JPA/Hibernate",
-      "img": "http://www.mastertheboss.com/wp-content/uploads/2021/12/jpalogo.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI17dcdukFbZPyqr2JTq42WAGIPQK284kRTUhhvpKtTSdbsarc7Zvb1_eF&s=10",
       "level": "BEGINNER"
     },
     {
@@ -101,13 +101,13 @@
     {
       "id": 13,
       "name": "SQL Server",
-      "img": "http://clipart.info/images/ccovers/1499955337microsoft-sql-server-logo-png.png",
+      "img": "https://cdn-icons-png.flaticon.com/512/5968/5968364.png",
       "level": "BEGINNER"
     },
     {
       "id": 14,
       "name": "Git",
-      "img": "https://icon-library.com/images/github-icon-svg/github-icon-svg-12.jpg",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg",
       "level": "BEGINNER"
     },
     {
@@ -143,7 +143,7 @@
     {
       "id": 20,
       "name": "Cloudinary",
-      "img": "https://marketplace.commercetools.com/img/containers/assets/cloudinary_logo_blue_769x537.png/8e29c2855e06be62262107337a1818ec.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAt2B-XFOm2WnBsU_oaXTctyenAhL1ZSGevScnPnGOeg&s=10",
       "level": "BEGINNER"
     },
     {
@@ -181,11 +181,54 @@
       "name": "Redis",
       "img": "https://cdn4.iconfinder.com/data/icons/redis-2/1451/Untitled-2-128.png",
       "level": "BEGINNER"
+    },
+    {
+      "id": 27,
+      "name": "C#",
+      "img": "https://khaind.github.io/img/csharp-icon.png",
+      "level": "BEGINNER"
+    },
+    {
+      "id": 28,
+      "name": ".NET Core",
+      "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
+      "level": "BEGINNER"
     }
   ],
   "projects": [
     {
       "id": 1,
+      "name": "WMS - Warehouse Management System",
+      "description": "WMAS is a comprehensive warehouse management system that streamlines inventory control, order fulfillment, and logistics operations for businesses of all sizes.",
+      "technology": "Blazor, .NET Core, SQL Server",
+      "githubLink": "",
+      "startDate": "2026-04-23",
+      "endDate": "2026-09-30",
+      "status": "COMPLETED",
+      "img": "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
+      "skills": [
+        {
+          "id": 1,
+          "name": "Blazor",
+          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
+          "level": "BEGINNER"
+        },
+        {
+          "id": 2,
+          "name": ".NET Core",
+          "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
+          "level": "BEGINNER"
+        },
+        {
+          "id": 3,
+          "name": "SQL Server",
+          "img": "https://cdn-icons-png.flaticon.com/512/5968/5968364.png",
+          "level": "BEGINNER"
+        }
+      ]
+    },
+    {
+      "id": 2,
       "name": "Barber Shop",
       "description": "A modern barber shop offering professional haircuts, shaves, and grooming services. Convenient online booking and quality customer care.",
       "technology": "React, Spring Boot, MySQL",
@@ -216,7 +259,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 3,
       "name": "Online Programming Learning Management",
       "description": "An online platform for learning programming through structured video tutorials, integrated with a built-in code editor for hands-on practice.",
       "technology": "React, Spring Boot, PostgreSQL",
@@ -247,7 +290,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "name": "Blog Application",
       "description": "A blog web app built with React and Spring Boot, allowing users to create and like posts.",
       "technology": "React, Spring Boot, MySQL",
@@ -278,7 +321,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "name": "URL Checker Application",
       "description": "A web application that checks the safety of URLs using Google Safe Browsing, VirusTotal, and PhishTank APIs",
       "technology": "React, Spring Boot, MySQL",
@@ -309,7 +352,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "name": "Microservice-Platform for User-Project Management",
       "description": "A scalable microservices-based User–Project Management system that enables multiple users to collaborate across multiple projects with secure communication and independent service deployment.",
       "technology": "Spring Boot, MySQL",
