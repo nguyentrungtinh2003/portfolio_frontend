@@ -19,6 +19,56 @@
       "projects": [1, 2]
     }
   ],
+  "experiences": [
+    {
+      "id": 1,
+      "company": "TKSolution",
+      "logo": "/img-TK.jpg",
+      "position": "Software Developer",
+      "period": "6 months",
+      "description": "Worked on a Warehouse Management System (WMS), covering both development and customer support.",
+      "responsibilities": [
+        "Built master data modules: units of measure, product categories, suppliers, products, warehouse locations, etc.",
+        "Developed inbound and outbound (receiving and shipping) functions.",
+        "Implemented data import from Excel files.",
+        "Designed print templates and LPN labels with barcodes using Telerik Reporting.",
+        "Supported customers in using the WMS software.",
+        "Supported PDA devices for scanning product QR codes and pallet LPNs, receiving and shipping goods, allocating stock, holding stock and inventory counting."
+      ],
+      "images": [
+        "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
+        "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2024-12-vts1_064-jurriaanhuting-1-1024x574-1.jpg",
+        "https://www.bcd4rf.net/wp-content/uploads/2026/10/lpn-label-on-pallet-illustration.jpg",
+        "https://miniai.s3.vn-hcm-1.vietnix.cloud/wp-content/uploads/2025/12/quan-ly-kho-bang-qr-code-1-mini-ai.jpg",
+        "https://ocd.vn/wp-content/uploads/2025/03/Ung-dung-QR-Code-trong-quan-ly-kho.jpg",
+        "https://onetechgroup.com.vn/wp-content/uploads/2026/11/quan-ly-kho-bang-qr-code-la-gi.jpg"
+      ],
+      "skillIds": [29,27,28,13]
+    },
+    {
+  "id": 2,
+  "company": "Kyanon Digital",
+  "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1.aliyuncs.com/company-logo/3bd78d77b5c97c03fda2693cb5411d30.jpg",
+  "position": "Software Developer",
+  "period": "3 months",
+  "description": "Researched and practiced modern development platforms, from AI-powered applications to low-code solutions, while completing hands-on projects and professional certification.",
+  "responsibilities": [
+    "Engineered an AI-powered Document Analyzer using Node.js and the Gemini API to analyze academic materials and provide subject-specific insights.",
+    "Developed RESTful APIs with MongoDB for flexible data storage.",
+    "Explored Mendix for rapid low-code application prototyping and CRUD operations.",
+    "Mastered Oracle APEX through intensive hands-on development.",
+    "Achieved the Oracle APEX Cloud Developer Professional certification.",
+    "Participated in an AI Agent mini project as part of the team."
+  ],
+  "certificate": "Oracle APEX Cloud Developer Professional",
+  "images": [
+    "/img-kyanon1.jpg",
+    "/img-kyanon2.jpg",
+    "/img-kyanon3.jpg"
+  ],
+  "skillIds": [30, 31, 32, 33, 34, 35]
+}
+  ],
   "skills": [
     {
       "id": 1,
@@ -47,7 +97,7 @@
     {
       "id": 5,
       "name": "Bootstrap",
-      "img": "http://pluspng.com/img-png/bootstrap-png-bootstrap-512.png",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/3840px-Bootstrap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
       "level": "BEGINNER"
     },
     {
@@ -71,7 +121,7 @@
     {
       "id": 9,
       "name": "OAuth2",
-      "img": "http://www.daimto.com/wp-content/uploads/2015/08/Google-OAuth@2x.png",
+      "img": "https://images.viblo.asia/7f3e571e-f304-41fa-affa-d3d710acba9f.jpg",
       "level": "BEGINNER"
     },
     {
@@ -193,6 +243,11 @@
       "name": ".NET Core",
       "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
       "level": "BEGINNER"
+    },{
+      "id": 29,
+      "name": "Blazor",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "level": "BEGINNER"
     }
   ],
   "projects": [
@@ -206,25 +261,8 @@
       "endDate": "2026-09-30",
       "status": "COMPLETED",
       "img": "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
-      "skills": [
-        {
-          "id": 1,
-          "name": "Blazor",
-          "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": ".NET Core",
-          "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 3,
-          "name": "SQL Server",
-          "img": "https://cdn-icons-png.flaticon.com/512/5968/5968364.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+       29,27,28,13
       ]
     },
     {
@@ -237,25 +275,8 @@
       "endDate": "2023-06-01",
       "status": "COMPLETED",
       "img": "https://sallauretta.com/wp-content/uploads/51259655_ml.jpg",
-      "skills": [
-        {
-          "id": 1,
-          "name": "React",
-          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": "Spring Boot",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 3,
-          "name": "MySQL",
-          "img": "https://cdn4.iconfinder.com/data/icons/logos-3/181/MySQL-1024.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+        4,6,7,12
       ]
     },
     {
@@ -268,25 +289,8 @@
       "endDate": "2022-11-01",
       "status": "COMPLETED",
       "img": "./img-code.png",
-      "skills": [
-        {
-          "id": 1,
-          "name": "React",
-          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": "Spring Boot",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 3,
-          "name": "PostgreSQL",
-          "img": "https://cdn.icon-icons.com/icons2/2699/PNG/512/postgresql_src_logo_icon_170834.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+        4,6,7,25
       ]
     },
     {
@@ -299,25 +303,8 @@
       "endDate": "2022-11-01",
       "status": "COMPLETED",
       "img": "https://cdn.pixabay.com/photo/2012/05/07/18/57/blog-49006_1280.png",
-      "skills": [
-        {
-          "id": 1,
-          "name": "React",
-          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": "Spring Boot",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 3,
-          "name": "MySQL",
-          "img": "https://cdn4.iconfinder.com/data/icons/logos-3/181/MySQL-1024.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+       4,6,7,12
       ]
     },
     {
@@ -330,25 +317,8 @@
       "endDate": "2025-10-01",
       "status": "COMPLETED",
       "img": "./img-url-checker.png",
-      "skills": [
-        {
-          "id": 1,
-          "name": "React",
-          "img": "https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2019/01/react.jpg",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": "Spring Boot",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 3,
-          "name": "PostgreSQL",
-          "img": "https://cdn.icon-icons.com/icons2/2699/PNG/512/postgresql_src_logo_icon_170834.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+       4,6,7,25
       ]
     },
     {
@@ -361,19 +331,8 @@
       "endDate": "2025-12-01",
       "status": "COMPLETED",
       "img": "./microservice.png",
-      "skills": [
-        {
-          "id": 1,
-          "name": "Spring Boot",
-          "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-          "level": "BEGINNER"
-        },
-        {
-          "id": 2,
-          "name": "MySQL",
-          "img": "https://cdn4.iconfinder.com/data/icons/logos-3/181/MySQL-1024.png",
-          "level": "BEGINNER"
-        }
+      "skillIds": [
+       6,7,12
       ]
     }
   ]

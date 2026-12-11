@@ -1,9 +1,12 @@
 import { useState, useEffect } from "react";
 import APIProject from "../APIProject";
 import { FaGithub } from "react-icons/fa";
+import data from "../../data.json";
 
 export default function MyPortfolio() {
   const [projects, setProjects] = useState([]);
+
+  const skillMap = new Map(data.skills.map((skill) => [skill.id, skill]));
 
   useEffect(() => {
     const fetchData = async () => {
@@ -64,16 +67,16 @@ export default function MyPortfolio() {
                     </h5>
                     <p className="card-text text-light">{item.description}</p>
 
-                    {item.skills?.length > 0 && (
+                    {item.skillIds?.length > 0 && (
                       <div className="d-flex flex-wrap justify-content-center gap-3 mt-3">
-                        {item.skills.map((ski, skillIndex) => (
+                        {item.skillIds.map((ski, skillIndex) => (
                           <div
                             key={skillIndex}
                             className="text-center d-flex flex-column align-items-center"
                           >
                             <img
-                              src={ski.img}
-                              alt={ski.name}
+                              src={skillMap.get(ski)?.img || "/default-skill-image.jpg"}
+                              alt={skillMap.get(ski)?.name || "Skill"}
                               className="img-fluid border rounded shadow-sm"
                               style={{
                                 width: "50px",
@@ -81,7 +84,7 @@ export default function MyPortfolio() {
                                 objectFit: "cover",
                               }}
                             />
-                            <p className="small text-light mt-1">{ski.name}</p>
+                            <p className="small text-light mt-1">{skillMap.get(ski)?.name || "Skill"}</p>
                           </div>
                         ))}
                       </div>
