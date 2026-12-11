@@ -24,11 +24,11 @@ function Footer() {
         <div className="col-4">
           <ul className="d-flex list-unstyled">
             {[
-              { to: "HeroSection", label: "Trang chủ" },
-              { to: "AboutMe", label: "Giới thiệu" },
-              { to: "MyExperience", label: "Kinh nghiệm" },
-              { to: "MySkills", label: "Kỹ năng" },
-              { to: "MyProjects", label: "Dự án" },
+              { to: "HeroSection", label: "Home" },
+              { to: "AboutMe", label: "About Me" },
+              { to: "MyExperience", label: "Experiences" },
+              { to: "MySkills", label: "Skills" },
+              { to: "MyProjects", label: "Projects" },
             ].map((item, index) => (
               <li key={index} className="mb-2">
                 <Link
