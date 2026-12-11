@@ -80,9 +80,10 @@ function Navbar() {
         <div className={`collapse navbar-collapse ${navActive ? "show" : ""}`}>
           <ul className="navbar-nav ms-auto text-center text-lg-start gap-lg-4">
             {[
-              { label: "Home", to: "heroSection" },
+              { label: "Home", to: "HeroSection" },
               { label: "About Me", to: "AboutMe" },
-              { label: "Skills", to: "mySkills" },
+                { label: "Experiences", to: "MyExperience" },
+              { label: "Skills", to: "MySkills" },
               { label: "Projects", to: "MyProjects" },
             ].map((item, i) => (
               <li key={i} className="nav-item">

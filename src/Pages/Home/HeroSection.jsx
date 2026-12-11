@@ -34,7 +34,7 @@ export default function HeroSection() {
   }
 
   return (
-    <section id="heroSection" className="bg-dark text-warning py-5 mt-100">
+    <section id="HeroSection" className="bg-dark text-warning py-5 mt-100">
       <div className="container">
         <div className="row align-items-center justify-content-between">
           {/* Cột nội dung - bên trái */}

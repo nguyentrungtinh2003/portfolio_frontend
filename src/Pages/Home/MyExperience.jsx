@@ -7,9 +7,9 @@ export default function Experience() {
   const [preview, setPreview] = useState(null); // ảnh đang phóng to
 
   return (
-    <section id="Experience" className="bg-dark text-white py-5">
+    <section id="MyExperience" className="bg-dark text-white py-5">
       <div className="container">
-        <h1 className="fw-bold text-warning mb-5 text-center">Experience</h1>
+        <h1 className="fw-bold text-warning mb-5 text-center">My Experiences</h1>
 
         <div className="row justify-content-center">
           <div className="col-lg-10">

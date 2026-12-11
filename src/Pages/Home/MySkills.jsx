@@ -34,7 +34,7 @@ export default function MySkills() {
   }
 
   return (
-    <section className="bg-dark text-warning py-5" id="mySkills">
+    <section className="bg-dark text-warning py-5" id="MySkills">
       <div className="container">
         <div className="text-center mb-5">
           <h1 className="fw-bold text-warning">My Skills</h1>
