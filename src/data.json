@@ -69,287 +69,382 @@
   "skillIds": [31,21,32]
 }
   ],
-  "skills": [
-    {
-      "id": 1,
-      "name": "HTML",
-      "img": "https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 2,
-      "name": "CSS",
-      "img": "https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-css/sta-je-css.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 3,
-      "name": "JavaScript",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 4,
-      "name": "React",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 5,
-      "name": "Bootstrap",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/3840px-Bootstrap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 6,
-      "name": "Java",
-      "img": "https://download.logo.wine/logo/Java_(programming_language)/Java_(programming_language)-Logo.wine.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 7,
-      "name": "Spring Boot",
-      "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 8,
-      "name": "JWT",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipVd4l6gqXHWruONT1QT9-kCTj37WE5T6GTawANmLCs7NlpVT1IZsLZg&s=10",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 9,
-      "name": "OAuth2",
-      "img": "https://images.ctfassets.net/23aumh6u8s0i/5XOG7z1xjh4riw3oHmWtwk/1228cd42be37d08b751dd1e1fcc78ff7/oauth-2",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 10,
-      "name": "JPA/Hibernate",
-      "img": "https://cdn.freebiesupply.com/logos/thumbs/2x/hibernate-logo.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 19,
-      "name": "Junit/Mockito",
-      "img": "https://svgicons.com/img/26052/junit.svg",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 11,
-      "name": "WebSocket",
-      "img": "https://www.outsystems.com/Forge_BL/rest/ComponentThumbnail/GetURL_ComponentThumbnail?ProjectImageId=17523",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 12,
-      "name": "MySQL",
-      "img": "https://cdn4.iconfinder.com/data/icons/logos-3/181/MySQL-1024.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 13,
-      "name": "SQL Server",
-      "img": "https://cdn-icons-png.flaticon.com/512/5968/5968364.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 14,
-      "name": "Git",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/3840px-Git_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 15,
-      "name": "Postman",
-      "img": "https://www.gartner.com/pi/vendorimages/postman_full-life-cycle-api-management_1633960356020.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 16,
-      "name": "Docker",
-      "img": "https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/97_Docker_logo_logos-1024.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 17,
-      "name": "Linux",
-      "img": "https://cdn.iconscout.com/icon/free/png-512/linux-17-570099.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 18,
-      "name": "Jira",
-      "img": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jira.webp",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 19,
-      "name": "Swagger",
-      "img": "https://svgstack.com/media/img/swagger-logo-xTUe014050.webp",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 20,
-      "name": "Cloudinary",
-      "img": "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/1/cloudinary-icon-ug0qqy8ms6ozyzy6cntbll.png/cloudinary-icon-hz05evx1htrghud89kpab4.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 21,
-      "name": "MongoDB",
-      "img": "https://www.pngkey.com/png/full/383-3838923_open-mongodb-icon.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 22,
-      "name": "Vercel",
-      "img": "https://ik.imagekit.io/asyrafhussin/purecss/vercel-logo_pRxdMheEW.png?tr=w-1080",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 23,
-      "name": "Render",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQad04Zi8X5WSAqAJYrbtO3KNu8D1UISyBx_93K4YWQDpclOACPLdgdFeZ2&s=10",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 24,
-      "name": "NodeJS",
-      "img": "https://pluspng.com/img-png/nodejs-png-nodejs-icon-png-50-px-1600.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 25,
-      "name": "PostgreSQL",
-      "img": "https://cdn.icon-icons.com/icons2/2699/PNG/512/postgresql_src_logo_icon_170834.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 26,
-      "name": "Redis",
-      "img": "https://cdn4.iconfinder.com/data/icons/redis-2/1451/Untitled-2-128.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 27,
-      "name": "C#",
-      "img": "https://khaind.github.io/img/csharp-icon.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 28,
-      "name": ".NET Core",
-      "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
-      "level": "BEGINNER"
-    },{
-      "id": 29,
-      "name": "Blazor",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "level": "BEGINNER"
-    },{
-      "id": 30,
-      "name": "Telerik",
-      "img": "https://d585tldpucybw.cloudfront.net/sfimages/default-source/blogs/author-images/progress-blog-default-logo-transparent.png",
-      "level": "BEGINNER"
-    },
-    {
-      "id": 31,
-      "name": "Mendix",
-      "img": "https://www.abbyy.com/marketplace/_next/image/?url=https%3A%2F%2Fmedialib.abbyy.com%2Fabbyydeveloc5ba-xmc0fa5-prod859e-c28d%2Fmedia%2Fproject%2Fabbyy%2Fmarketplace%2Fassets%2Fconnectors%2Fmendix%2Fmendix_400x220.jpg%3Fh%3D220%26iar%3D0%26w%3D400&w=3840&q=75",
-      "level": "BEGINNER"
-    },{
-      "id": 32,
-      "name": "Oracle APEX",
-      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnpUY-MgKCq5NSoR-Fzqxv0tIulMor7wSWDxxB028X1gSQ3-9rAcCsS6c&s=10",
-      "level": "BEGINNER"
-    }
-  ],
+"skills": [
+  {
+    "id": 1,
+    "name": "HTML",
+    "img": "https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-html/sta-je-html.jpg",
+    "level": "BEGINNER",
+    "desc": "I can structure web pages using basic HTML tags such as headings, lists, links, images and forms. I understand semantic elements and how to build a simple page layout."
+  },
+  {
+    "id": 2,
+    "name": "CSS",
+    "img": "https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-css/sta-je-css.png",
+    "level": "BEGINNER",
+    "desc": "I can style web pages with colors, fonts, spacing and basic layouts using Flexbox. I know how to make simple responsive designs with media queries."
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "level": "BEGINNER",
+    "desc": "I understand core JavaScript concepts like variables, functions, arrays and DOM manipulation. I can handle events and fetch data from an API."
+  },
+  {
+    "id": 4,
+    "name": "React",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "level": "BEGINNER",
+    "desc": "I can build simple interfaces with functional components, props and state. I use hooks like useState and useEffect to manage data and call APIs."
+  },
+  {
+    "id": 5,
+    "name": "Bootstrap",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/3840px-Bootstrap_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "level": "BEGINNER",
+    "desc": "I use the Bootstrap grid system and ready-made components like cards, modals and buttons. This helps me build clean, responsive pages quickly."
+  },
+  {
+    "id": 6,
+    "name": "Java",
+    "img": "https://download.logo.wine/logo/Java_(programming_language)/Java_(programming_language)-Logo.wine.png",
+    "level": "BEGINNER",
+    "desc": "I understand Java syntax and the core OOP concepts: classes, inheritance, polymorphism and encapsulation. I can use collections and exception handling to write small programs."
+  },
+  {
+    "id": 7,
+    "name": "Spring Boot",
+    "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt-h5BnuWvoOMEVwD386k6fd-reYDF0VfY-e4SGoKXMb3mGcgEDtejEnmQDbCIHv09BeozLJEqU7y8iGktyob_4tnPQKlJXUT97qmVD7xQRrzoDKcYQTtq-mtgNjDJ_IB0kScGfndVdaD1dDivojIJ3Eia2hS-3Z4UoiV9o7VIFoavplpyfkWRGNnSlds/w447-h447/spring-boot-1_5zDxm9B.webp",
+    "level": "BEGINNER",
+    "desc": "I can create basic REST APIs with controllers, services and repositories. I understand dependency injection and simple application configuration."
+  },
+  {
+    "id": 8,
+    "name": "JWT",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRipVd4l6gqXHWruONT1QT9-kCTj37WE5T6GTawANmLCs7NlpVT1IZsLZg&s=10",
+    "level": "BEGINNER",
+    "desc": "I understand how JSON Web Tokens work for stateless authentication. I can generate and validate tokens to protect basic API endpoints."
+  },
+  {
+    "id": 9,
+    "name": "OAuth2",
+    "img": "https://images.ctfassets.net/23aumh6u8s0i/5XOG7z1xjh4riw3oHmWtwk/1228cd42be37d08b751dd1e1fcc78ff7/oauth-2",
+    "level": "BEGINNER",
+    "desc": "I understand the basic OAuth2 login flow and the roles of client, authorization server and resource server. I can set up simple social login such as Google."
+  },
+  {
+    "id": 10,
+    "name": "JPA/Hibernate",
+    "img": "https://cdn.freebiesupply.com/logos/thumbs/2x/hibernate-logo.png",
+    "level": "BEGINNER",
+    "desc": "I can map Java classes to database tables using entities and annotations. I know basic CRUD operations and simple relationships like one-to-many."
+  },
+  {
+    "id": 33,
+    "name": "Junit/Mockito",
+    "img": "https://svgicons.com/img/26052/junit.svg",
+    "level": "BEGINNER",
+    "desc": "I can write basic unit tests with JUnit using assertions and test annotations. I use Mockito to mock simple dependencies in service classes."
+  },
+  {
+    "id": 11,
+    "name": "WebSocket",
+    "img": "https://www.outsystems.com/Forge_BL/rest/ComponentThumbnail/GetURL_ComponentThumbnail?ProjectImageId=17523",
+    "level": "BEGINNER",
+    "desc": "I understand how WebSocket keeps a two-way connection open between client and server. I can build a simple real-time feature such as a basic chat."
+  },
+  {
+    "id": 12,
+    "name": "MySQL",
+    "img": "https://cdn4.iconfinder.com/data/icons/logos-3/181/MySQL-1024.png",
+    "level": "BEGINNER",
+    "desc": "I can design simple tables and write basic queries with SELECT, INSERT, UPDATE and DELETE. I know how to use JOIN and primary/foreign keys."
+  },
+  {
+    "id": 13,
+    "name": "SQL Server",
+    "img": "https://cdn-icons-png.flaticon.com/512/5968/5968364.png",
+    "level": "BEGINNER",
+    "desc": "I can create databases and tables and run basic T-SQL queries in SQL Server Management Studio. I understand simple joins, constraints and stored procedures."
+  },
+  {
+    "id": 14,
+    "name": "Git",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/3840px-Git_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "level": "BEGINNER",
+    "desc": "I use basic Git commands such as clone, commit, push, pull and branch to manage my code. I can push projects to GitHub and resolve simple merge conflicts."
+  },
+  {
+    "id": 15,
+    "name": "Postman",
+    "img": "https://www.gartner.com/pi/vendorimages/postman_full-life-cycle-api-management_1633960356020.png",
+    "level": "BEGINNER",
+    "desc": "I use Postman to send GET, POST, PUT and DELETE requests and check API responses. I can save requests in collections and set headers and tokens."
+  },
+  {
+    "id": 16,
+    "name": "Docker",
+    "img": "https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/97_Docker_logo_logos-1024.png",
+    "level": "BEGINNER",
+    "desc": "I understand images and containers and can write a simple Dockerfile. I can run an app and a database together using basic Docker Compose."
+  },
+  {
+    "id": 17,
+    "name": "Linux",
+    "img": "https://cdn.iconscout.com/icon/free/png-512/linux-17-570099.png",
+    "level": "BEGINNER",
+    "desc": "I can navigate the terminal and manage files, folders and permissions with basic commands. I can install packages and run simple services."
+  },
+  {
+    "id": 18,
+    "name": "Jira",
+    "img": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jira.webp",
+    "level": "BEGINNER",
+    "desc": "I can create and update tasks on a Jira board and move them through the workflow. I understand the basics of sprints and Agile teamwork."
+  },
+  {
+    "id": 19,
+    "name": "Swagger",
+    "img": "https://svgstack.com/media/img/swagger-logo-xTUe014050.webp",
+    "level": "BEGINNER",
+    "desc": "I use Swagger UI to document and test REST APIs directly in the browser. I can add basic annotations so endpoints are described clearly."
+  },
+  {
+    "id": 20,
+    "name": "Cloudinary",
+    "img": "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/1/cloudinary-icon-ug0qqy8ms6ozyzy6cntbll.png/cloudinary-icon-hz05evx1htrghud89kpab4.png",
+    "level": "BEGINNER",
+    "desc": "I can upload images to Cloudinary and use the returned URL in my apps. I know the basics of cloud media storage and simple image transformations."
+  },
+  {
+    "id": 21,
+    "name": "MongoDB",
+    "img": "https://www.pngkey.com/png/full/383-3838923_open-mongodb-icon.png",
+    "level": "BEGINNER",
+    "desc": "I understand NoSQL concepts such as collections and documents. I can perform basic CRUD operations and simple queries."
+  },
+  {
+    "id": 22,
+    "name": "Vercel",
+    "img": "https://ik.imagekit.io/asyrafhussin/purecss/vercel-logo_pRxdMheEW.png?tr=w-1080",
+    "level": "BEGINNER",
+    "desc": "I can deploy front-end projects from GitHub to Vercel and set up environment variables. I know how automatic deployments work after each push."
+  },
+  {
+    "id": 23,
+    "name": "Render",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQad04Zi8X5WSAqAJYrbtO3KNu8D1UISyBx_93K4YWQDpclOACPLdgdFeZ2&s=10",
+    "level": "BEGINNER",
+    "desc": "I can deploy a simple back-end service or web app on Render from a GitHub repository. I know how to configure build commands and environment variables."
+  },
+  {
+    "id": 24,
+    "name": "NodeJS",
+    "img": "https://pluspng.com/img-png/nodejs-png-nodejs-icon-png-50-px-1600.png",
+    "level": "BEGINNER",
+    "desc": "I can run JavaScript on the server and build a basic API with Express. I know how to use npm packages and handle simple routes."
+  },
+  {
+    "id": 25,
+    "name": "PostgreSQL",
+    "img": "https://cdn.icon-icons.com/icons2/2699/PNG/512/postgresql_src_logo_icon_170834.png",
+    "level": "BEGINNER",
+    "desc": "I can create tables and run basic SQL queries in PostgreSQL. I understand primary keys, foreign keys and simple joins."
+  },
+  {
+    "id": 26,
+    "name": "Redis",
+    "img": "https://cdn4.iconfinder.com/data/icons/redis-2/1451/Untitled-2-128.png",
+    "level": "BEGINNER",
+    "desc": "I understand Redis as a fast in-memory key-value store used for caching. I can use basic commands like SET, GET and EXPIRE."
+  },
+  {
+    "id": 27,
+    "name": "C#",
+    "img": "https://khaind.github.io/img/csharp-icon.png",
+    "level": "BEGINNER",
+    "desc": "I know C# syntax and basic OOP concepts such as classes, interfaces and inheritance. I can build small console and desktop applications."
+  },
+  {
+    "id": 28,
+    "name": ".NET Core",
+    "img": "https://api.civo.com/k3s-marketplace/aspnet.png",
+    "level": "BEGINNER",
+    "desc": "I can create a basic ASP.NET Core Web API with controllers and routing. I understand dependency injection and simple Entity Framework usage."
+  },
+  {
+    "id": 29,
+    "name": "Blazor",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blazor.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "level": "BEGINNER",
+    "desc": "I can build simple interactive web pages with Blazor components written in C#. I understand data binding and basic event handling."
+  },
+  {
+    "id": 30,
+    "name": "Telerik",
+    "img": "https://d585tldpucybw.cloudfront.net/sfimages/default-source/blogs/author-images/progress-blog-default-logo-transparent.png",
+    "level": "BEGINNER",
+    "desc": "I use Telerik UI components such as grids and forms to build interfaces faster. I can bind data to a grid with basic paging and sorting."
+  },
+  {
+    "id": 31,
+    "name": "Mendix",
+    "img": "https://www.abbyy.com/marketplace/_next/image/?url=https%3A%2F%2Fmedialib.abbyy.com%2Fabbyydeveloc5ba-xmc0fa5-prod859e-c28d%2Fmedia%2Fproject%2Fabbyy%2Fmarketplace%2Fassets%2Fconnectors%2Fmendix%2Fmendix_400x220.jpg%3Fh%3D220%26iar%3D0%26w%3D400&w=3840&q=75",
+    "level": "BEGINNER",
+    "desc": "I understand the basics of low-code development with Mendix. I can build simple apps using visual pages, domain models and microflows."
+  },
+  {
+    "id": 32,
+    "name": "Oracle APEX",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnpUY-MgKCq5NSoR-Fzqxv0tIulMor7wSWDxxB028X1gSQ3-9rAcCsS6c&s=10",
+    "level": "BEGINNER",
+    "desc": "I can create simple low-code web apps on Oracle APEX, such as forms and reports connected to a database. I understand the basics of pages and SQL-based components."
+  }
+],
   "projects": [
-    {
-      "id": 1,
-      "name": "WMS - Warehouse Management System",
-      "description": "WMS is a comprehensive warehouse management system that streamlines inventory control, order fulfillment, and logistics operations for businesses of all sizes.",
-      "technology": "Blazor, Telerik, .NET Core, SQL Server",
-      "githubLink": "",
-      "startDate": "2026-04-23",
-      "endDate": "2026-09-30",
-      "status": "COMPLETED",
-      "img": "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
-      "skillIds": [
-       29,30,27,28,13
-      ]
-    },
-    {
-      "id": 2,
-      "name": "Barber Shop",
-      "description": "A modern barber shop offering professional haircuts, shaves, and grooming services. Convenient online booking and quality customer care.",
-      "technology": "React, Spring Boot, MySQL",
-      "githubLink": "https://github.com/nguyentrungtinh2003/barbershop_frontend,https://github.com/nguyentrungtinh2003/barbershop_backend",
-      "startDate": "2023-01-01",
-      "endDate": "2023-06-01",
-      "status": "COMPLETED",
-      "img": "https://sallauretta.com/wp-content/uploads/51259655_ml.jpg",
-      "skillIds": [
-        4,6,7,12
-      ]
-    },
-    {
-      "id": 3,
-      "name": "Online Programming Learning Management",
-      "description": "An online platform for learning programming through structured video tutorials, integrated with a built-in code editor for hands-on practice.",
-      "technology": "React, Spring Boot, PostgreSQL",
-      "githubLink": "https://github.com/nguyentrungtinh2003/online_learning_management_system_frontend,https://github.com/nguyentrungtinh2003/online_learning_management_system_backend",
-      "startDate": "2022-05-01",
-      "endDate": "2022-11-01",
-      "status": "COMPLETED",
-      "img": "./img-code.png",
-      "skillIds": [
-        4,6,7,25
-      ]
-    },
-    {
-      "id": 4,
-      "name": "Blog Application",
-      "description": "A blog web app built with React and Spring Boot, allowing users to create and like posts.",
-      "technology": "React, Spring Boot, MySQL",
-      "githubLink": "https://github.com/nguyentrungtinh2003/Blog-Frontend,https://github.com/nguyentrungtinh2003/Blog-Backend",
-      "startDate": "2022-05-01",
-      "endDate": "2022-11-01",
-      "status": "COMPLETED",
-      "img": "https://cdn.pixabay.com/photo/2012/05/07/18/57/blog-49006_1280.png",
-      "skillIds": [
-       4,6,7,12
-      ]
-    },
-    {
-      "id": 5,
-      "name": "URL Checker Application",
-      "description": "A web application that checks the safety of URLs using Google Safe Browsing, VirusTotal, and PhishTank APIs",
-      "technology": "React, Spring Boot, MySQL",
-      "githubLink": "https://github.com/nguyentrungtinh2003/check_link_frontend,https://github.com/nguyentrungtinh2003/check_link_backend",
-      "startDate": "2025-08-01",
-      "endDate": "2025-10-01",
-      "status": "COMPLETED",
-      "img": "./img-url-checker.png",
-      "skillIds": [
-       4,6,7,25
-      ]
-    },
-    {
-      "id": 6,
-      "name": "Microservice-Platform for User-Project Management",
-      "description": "A scalable microservices-based User–Project Management system that enables multiple users to collaborate across multiple projects with secure communication and independent service deployment.",
-      "technology": "Spring Boot, MySQL",
-      "githubLink": "https://github.com/nguyentrungtinh2003/microservices-platform",
-      "startDate": "2025-11-01",
-      "endDate": "2025-12-01",
-      "status": "COMPLETED",
-      "img": "./microservice.png",
-      "skillIds": [
-       6,7,12
-      ]
-    }
-  ]
+  {
+    "id": 1,
+    "name": "WMS - Warehouse Management System",
+    "description": "A warehouse management system for inventory control, goods receiving and issuing, with barcode/QR scanning and detailed reporting.",
+    "longDescription": "A web-based Warehouse Management System that digitizes daily warehouse operations. I built the master data modules and the inbound/outbound workflows, added Excel import and printable reports, and supported end users in adopting the system, including scanning goods with PDA devices on the warehouse floor.",
+    "features": [
+      "Master data management: units of measure, product categories, suppliers and products",
+      "Goods receipt (inbound) and goods issue (outbound) processing",
+      "Search, filter and full CRUD on all data screens",
+      "Bulk data import from Excel files",
+      "Detailed inbound and outbound reports printed with Telerik Reporting",
+      "PDA scanning of product QR codes and pallet LPN QR codes during receiving and issuing",
+      "Provided user support and guidance on how to use the WMS"
+    ],
+    "technology": "Blazor, Telerik, Telerik , .NET Core, SQL Server",
+    "githubLink": "",
+    "startDate": "2026-04-23",
+    "endDate": "2026-09-30",
+    "status": "COMPLETED",
+    "images": [
+      "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
+      "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2024-12-vts1_064-jurriaanhuting-1-1024x574-1.jpg",
+      "https://www.bcd4rf.net/wp-content/uploads/2026/10/lpn-label-on-pallet-illustration.jpg",
+      "https://miniai.s3.vn-hcm-1.vietnix.cloud/wp-content/uploads/2025/12/quan-ly-kho-bang-qr-code-1-mini-ai.jpg",
+      "https://ocd.vn/wp-content/uploads/2025/03/Ung-dung-QR-Code-trong-quan-ly-kho.jpg",
+      "https://onetechgroup.com.vn/wp-content/uploads/2026/11/quan-ly-kho-bang-qr-code-la-gi.jpg"
+    ],
+    "img": "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
+    "skillIds": [29, 30, 27, 28, 13]
+  },
+  {
+    "id": 2,
+    "name": "Barber Shop",
+    "description": "A barber shop web app with online booking by time slot, service selection, VNPay sandbox payment and customer feedback.",
+    "longDescription": "A full-stack booking platform for a modern barber shop. Customers pick a service and a time slot, pay online through the VNPay sandbox or in cash, and leave feedback after their visit. Admins manage barbers, services, shops and users from a management area.",
+    "features": [
+      "Online appointment booking by time slot and service selection",
+      "VNPay sandbox payment demo, plus cash payment confirmation",
+      "Customer reviews and feedback",
+      "Management screens (CRUD) for barbers, services, shops and users"
+    ],
+    "technology": "React, Spring Boot, MySQL, VNPay Sandbox",
+    "githubLink": "https://github.com/nguyentrungtinh2003/barbershop_frontend,https://github.com/nguyentrungtinh2003/barbershop_backend",
+    "startDate": "2025-01-01",
+    "endDate": "2026-03-01",
+    "status": "COMPLETED",
+    "img": "https://sallauretta.com/wp-content/uploads/51259655_ml.jpg",
+    "skillIds": [4, 6, 7, 12]
+  },
+  {
+    "id": 3,
+    "name": "Online Programming Learning Management",
+    "description": "An e-learning platform with video courses, quizzes, real-time chat, a built-in code editor and a coin system paid through VNPay sandbox.",
+    "longDescription": "A platform for learning programming online. Learners watch structured lessons, take quizzes, practice in a built-in code editor powered by the Judge API, and compete on a points-based ranking. Users top up through the VNPay sandbox, convert money into coins and spend them to buy courses.",
+    "features": [
+      "CRUD for users, courses, lessons and quizzes",
+      "VNPay sandbox top-up, converted into coins to purchase courses",
+      "Real-time chat between users",
+      "Blog section where learners share what they have learned",
+      "Ranking system based on user points",
+      "Online code editor integrated with the Judge API"
+    ],
+    "technology": "React, Spring Boot, PostgreSQL, WebSocket, VNPay Sandbox, Judge API",
+    "githubLink": "https://github.com/nguyentrungtinh2003/online_learning_management_system_frontend,https://github.com/nguyentrungtinh2003/online_learning_management_system_backend",
+    "startDate": "2024-12-01",
+    "endDate": "2025-06-01",
+    "status": "COMPLETED",
+    "images": [
+      "./Picture1.png",
+      "./Picture2.png",
+      "./Picture3.png",
+      "./Picture4.png",
+      "./Picture5.png",
+      "./Picture6.png",
+      "./Picture7.png",
+      "./Picture8.png",
+      "./Picture9.png"
+    ],
+    "img": "./img-code.png",
+    "skillIds": [4, 6, 7, 25, 11]
+  },
+  {
+    "id": 4,
+    "name": "URL Checker Application",
+    "description": "A web app that checks whether a URL is safe using Google Safe Browsing and VirusTotal, with a history of past checks.",
+    "longDescription": "A security-focused web application that lets users paste a URL and see whether it is safe or dangerous. It calls free third-party APIs such as Google Safe Browsing and VirusTotal, then shows the result and keeps a history so users can review previous checks.",
+    "features": [
+      "Check a URL using Google Safe Browsing and VirusTotal APIs",
+      "Clear safe / unsafe result",
+      "History of previously checked URLs"
+    ],
+    "technology": "React, Spring Boot, PostgreSQL, Google Safe Browsing API, VirusTotal API",
+    "githubLink": "https://github.com/nguyentrungtinh2003/check_link_frontend,https://github.com/nguyentrungtinh2003/check_link_backend",
+    "startDate": "2025-07-01",
+    "endDate": "2025-09-01",
+    "status": "COMPLETED",
+    "images": [
+      "./img-url1.jpg",
+      "./img-url2.jpg",
+      "./img-url-checker.png"
+    ],
+    "img": "./img-url-checker.png",
+    "skillIds": [4, 6, 7, 25]
+  },
+  {
+    "id": 5,
+    "name": "Blog Application",
+    "description": "A blog web app where users can write posts, comment, like and search content.",
+    "longDescription": "A simple full-stack blog application built to practice the fundamentals of web development. Users can register, publish posts, comment, like or unlike posts, and find content with search and basic filters.",
+    "features": [
+      "CRUD for users and blog posts",
+      "Comments on posts",
+      "Like and unlike posts",
+      "Search and basic filtering"
+    ],
+    "technology": "React, Spring Boot, MySQL",
+    "githubLink": "https://github.com/nguyentrungtinh2003/Blog-Frontend,https://github.com/nguyentrungtinh2003/Blog-Backend",
+    "startDate": "2024-08-01",
+    "endDate": "2025-01-01",
+    "status": "COMPLETED",
+    "img": "https://cdn.pixabay.com/photo/2012/05/07/18/57/blog-49006_1280.png",
+    "skillIds": [4, 6, 7, 12]
+  },
+  
+  {
+    "id": 6,
+    "name": "Microservice Platform for User-Project Management",
+    "description": "A learning project on microservices architecture with an API Gateway, a User Service and a Project Service.",
+    "longDescription": "A hands-on project to learn the basics of microservices. The system is split into independent services, a User Service and a Project Service, with an API Gateway as the single entry point for client requests.",
+    "features": [
+      "API Gateway as a single entry point",
+      "User Service for user management",
+      "Project Service for project management",
+      "Independent services communicating with each other"
+    ],
+    "technology": "Spring Boot, API Gateway, MySQL",
+    "githubLink": "https://github.com/nguyentrungtinh2003/microservices-platform",
+    "startDate": "2025-11-01",
+    "endDate": "",
+    "status": "IN_PROGRESS",
+    "img": "./microservice.png",
+    "skillIds": [6, 7, 12]
+  }
+]
 }

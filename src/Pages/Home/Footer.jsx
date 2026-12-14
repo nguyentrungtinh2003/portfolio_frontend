@@ -25,7 +25,7 @@ function Footer() {
           <ul className="d-flex list-unstyled">
             {[
               { to: "HeroSection", label: "Home" },
-              { to: "AboutMe", label: "About Me" },
+              { to: "AboutMe", label: "About" },
               { to: "MyExperience", label: "Experiences" },
               { to: "MySkills", label: "Skills" },
               { to: "MyProjects", label: "Projects" },

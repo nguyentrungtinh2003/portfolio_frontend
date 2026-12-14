@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import APISkill from "../APISkill";
-import { Badge } from "react-bootstrap";
+import { Badge, Modal } from "react-bootstrap";
 
 export default function MySkills() {
   const [skills, setSkills] = useState(null);
+  const [selected, setSelected] = useState(null);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -17,11 +18,7 @@ export default function MySkills() {
     fetchData();
   }, []);
 
-  if (!Array.isArray(skills)) {
-    console.error("Skills data is not an array:", skills);
-    return null;
-  }
-
+  // 1. Đang tải
   if (!skills) {
     return (
       <div className="text-center mt-5 bg-dark text-warning py-5">
@@ -31,6 +28,12 @@ export default function MySkills() {
         <p className="mt-2">Đang tải kỹ năng...</p>
       </div>
     );
+  }
+
+  // 2. Dữ liệu sai định dạng
+  if (!Array.isArray(skills)) {
+    console.error("Skills data is not an array:", skills);
+    return null;
   }
 
   return (
@@ -49,8 +52,16 @@ export default function MySkills() {
               <div
                 className="card h-100 border-0 shadow-sm rounded-4 bg-black text-warning"
                 style={{
+                  cursor: "pointer",
                   transition: "transform 0.3s ease, box-shadow 0.3s ease",
                 }}
+                onClick={() => setSelected(skill)}
+                onMouseEnter={(e) =>
+                  (e.currentTarget.style.transform = "translateY(-6px)")
+                }
+                onMouseLeave={(e) =>
+                  (e.currentTarget.style.transform = "translateY(0)")
+                }
               >
                 <img
                   src={skill.img || "/default-skill-image.jpg"}
@@ -66,11 +77,8 @@ export default function MySkills() {
                   <h5 className="card-title fw-bold mb-2">
                     {skill.name || "No Name"}
                   </h5>
-                  <Badge
-                    bg="warning"
-                    className="text-dark px-3 py-2 rounded-pill"
-                  >
-                    {skill.level}
+                  <Badge bg="warning" className="text-dark px-3 py-2 rounded-pill">
+                    View Details
                   </Badge>
                 </div>
               </div>
@@ -78,6 +86,37 @@ export default function MySkills() {
           ))}
         </div>
       </div>
+
+      {/* Modal nằm trong section */}
+      <Modal
+        show={!!selected}
+        onHide={() => setSelected(null)}
+        centered
+        contentClassName="bg-black text-warning border border-warning rounded-4"
+      >
+        {selected && (
+          <>
+            <Modal.Header closeButton closeVariant="white" className="border-warning">
+              <Modal.Title className="fw-bold">{selected.name}</Modal.Title>
+            </Modal.Header>
+            <Modal.Body>
+              <img
+                src={selected.img || "/default-skill-image.jpg"}
+                alt={selected.name}
+                className="w-100 rounded-3 mb-3 d-block mx-auto"
+                style={{ maxHeight: "200px", maxWidth: "200px"}}
+              />
+              <br></br>
+              <Badge bg="warning" className="text-dark px-3 py-2 rounded-pill mb-3">
+                {selected.level}
+              </Badge>
+              <p className="text-light mb-0">
+                {selected.desc || "Chưa có mô tả."}
+              </p>
+            </Modal.Body>
+          </>
+        )}
+      </Modal>
     </section>
   );
 }

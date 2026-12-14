@@ -81,7 +81,7 @@ function Navbar() {
           <ul className="navbar-nav ms-auto text-center text-lg-start gap-lg-4">
             {[
               { label: "Home", to: "HeroSection" },
-              { label: "About Me", to: "AboutMe" },
+              { label: "About", to: "AboutMe" },
                 { label: "Experiences", to: "MyExperience" },
               { label: "Skills", to: "MySkills" },
               { label: "Projects", to: "MyProjects" },
