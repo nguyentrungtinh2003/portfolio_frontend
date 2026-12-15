@@ -77,9 +77,9 @@ export default function MySkills() {
                   <h5 className="card-title fw-bold mb-2">
                     {skill.name || "No Name"}
                   </h5>
-                  <Badge bg="warning" className="text-dark px-3 py-2 rounded-pill">
+                  <button className="btn btn-outline-warning px-3 py-2 rounded-pill">
                     View Details
-                  </Badge>
+                  </button>
                 </div>
               </div>
             </div>
@@ -107,7 +107,7 @@ export default function MySkills() {
                 style={{ maxHeight: "200px", maxWidth: "200px"}}
               />
               <br></br>
-              <Badge bg="warning" className="text-dark px-3 py-2 rounded-pill mb-3">
+              <Badge bg="warning" text="dark" className="px-3 py-2 rounded-pill mb-3">
                 {selected.level}
               </Badge>
               <p className="text-light mb-0">

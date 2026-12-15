@@ -300,7 +300,35 @@
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnpUY-MgKCq5NSoR-Fzqxv0tIulMor7wSWDxxB028X1gSQ3-9rAcCsS6c&s=10",
     "level": "BEGINNER",
     "desc": "I can create simple low-code web apps on Oracle APEX, such as forms and reports connected to a database. I understand the basics of pages and SQL-based components."
-  }
+  },
+  {
+  "id": 33,
+  "name": "Google Safe Browsing API",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Google_Safe_Browsing.svg/960px-Google_Safe_Browsing.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+  "level": "BEGINNER",
+  "desc": "Used the Google Safe Browsing API to check URLs against Google's lists of unsafe sites, such as phishing and malware. I can send requests with an API key and read the response to tell whether a link is safe or flagged."
+},
+{
+  "id": 34,
+  "name": "VirusTotal API",
+  "img": "https://images.icon-icons.com/2699/PNG/512/virustotal_logo_icon_171247.png",
+  "level": "BEGINNER",
+  "desc": "Used the VirusTotal API to look up the reputation of files and URLs across many antivirus engines. I can submit a scan request and read the analysis report to see how many engines flagged it as malicious."
+},
+{
+  "id": 35,
+  "name": "VNPay Sandbox",
+  "img": "https://cdn.haitrieu.com/wp-content/uploads/2022/10/Icon-VNPAY-QR.png",
+  "level": "BEGINNER",
+  "desc": "Integrated the VNPay Sandbox to test the online payment flow without real money. I can create a payment request, redirect users to the payment page, and handle the return result to confirm whether a transaction succeeded."
+},
+{
+  "id": 36,
+  "name": "Judge0 API",
+  "img": "https://judge0.com/assets/icons/icon.svg",
+  "level": "BEGINNER",
+  "desc": "Used the Judge0 API to run code in multiple programming languages remotely. I can submit source code with test input, then fetch the output, status, and errors to display the result in my app."
+}
 ],
   "projects": [
   {
@@ -317,7 +345,7 @@
       "PDA scanning of product QR codes and pallet LPN QR codes during receiving and issuing",
       "Provided user support and guidance on how to use the WMS"
     ],
-    "technology": "Blazor, Telerik, Telerik , .NET Core, SQL Server",
+    "technology": "Blazor, Telerik, C#, .NET Core, SQL Server",
     "githubLink": "",
     "startDate": "2026-04-23",
     "endDate": "2026-09-30",
@@ -331,29 +359,10 @@
       "https://onetechgroup.com.vn/wp-content/uploads/2026/11/quan-ly-kho-bang-qr-code-la-gi.jpg"
     ],
     "img": "https://pub-32e95a1ec2184d0997fb23c550c6ddfe.r2.dev/uploads/backup-image/2019-12-he-thong-quan-ly-kho-hang-wms.jpg",
-    "skillIds": [29, 30, 27, 28, 13]
+    "skillIds": [29, 30, 27, 28, 13, 8]
   },
-  {
+   {
     "id": 2,
-    "name": "Barber Shop",
-    "description": "A barber shop web app with online booking by time slot, service selection, VNPay sandbox payment and customer feedback.",
-    "longDescription": "A full-stack booking platform for a modern barber shop. Customers pick a service and a time slot, pay online through the VNPay sandbox or in cash, and leave feedback after their visit. Admins manage barbers, services, shops and users from a management area.",
-    "features": [
-      "Online appointment booking by time slot and service selection",
-      "VNPay sandbox payment demo, plus cash payment confirmation",
-      "Customer reviews and feedback",
-      "Management screens (CRUD) for barbers, services, shops and users"
-    ],
-    "technology": "React, Spring Boot, MySQL, VNPay Sandbox",
-    "githubLink": "https://github.com/nguyentrungtinh2003/barbershop_frontend,https://github.com/nguyentrungtinh2003/barbershop_backend",
-    "startDate": "2025-01-01",
-    "endDate": "2026-03-01",
-    "status": "COMPLETED",
-    "img": "https://sallauretta.com/wp-content/uploads/51259655_ml.jpg",
-    "skillIds": [4, 6, 7, 12]
-  },
-  {
-    "id": 3,
     "name": "Online Programming Learning Management",
     "description": "An e-learning platform with video courses, quizzes, real-time chat, a built-in code editor and a coin system paid through VNPay sandbox.",
     "longDescription": "A platform for learning programming online. Learners watch structured lessons, take quizzes, practice in a built-in code editor powered by the Judge API, and compete on a points-based ranking. Users top up through the VNPay sandbox, convert money into coins and spend them to buy courses.",
@@ -365,7 +374,7 @@
       "Ranking system based on user points",
       "Online code editor integrated with the Judge API"
     ],
-    "technology": "React, Spring Boot, PostgreSQL, WebSocket, VNPay Sandbox, Judge API",
+    "technology": "React, Spring Boot, PostgreSQL, WebSocket, VNPay Sandbox, Judge0 API",
     "githubLink": "https://github.com/nguyentrungtinh2003/online_learning_management_system_frontend,https://github.com/nguyentrungtinh2003/online_learning_management_system_backend",
     "startDate": "2024-12-01",
     "endDate": "2025-06-01",
@@ -382,8 +391,28 @@
       "./Picture9.png"
     ],
     "img": "./img-code.png",
-    "skillIds": [4, 6, 7, 25, 11]
+    "skillIds": [4, 6, 7, 25, 11, 35, 36, 8, 9, 16, 20, 10]
   },
+  {
+    "id": 3,
+    "name": "Barber Shop",
+    "description": "A barber shop web app with online booking by time slot, service selection, VNPay sandbox payment and customer feedback.",
+    "longDescription": "A full-stack booking platform for a modern barber shop. Customers pick a service and a time slot, pay online through the VNPay sandbox or in cash, and leave feedback after their visit. Admins manage barbers, services, shops and users from a management area.",
+    "features": [
+      "Online appointment booking by time slot and service selection",
+      "VNPay sandbox payment demo, plus cash payment confirmation",
+      "Customer reviews and feedback",
+      "Management screens (CRUD) for barbers, services, shops and users"
+    ],
+    "technology": "React, Spring Boot, MySQL, VNPay Sandbox",
+    "githubLink": "https://github.com/nguyentrungtinh2003/barbershop_frontend,https://github.com/nguyentrungtinh2003/barbershop_backend",
+    "startDate": "2025-01-01",
+    "endDate": "2026-03-01",
+    "status": "COMPLETED",
+    "img": "https://sallauretta.com/wp-content/uploads/51259655_ml.jpg",
+    "skillIds": [4, 6, 7, 12, 35, 8, 9, 16, 20, 10]
+  },
+ 
   {
     "id": 4,
     "name": "URL Checker Application",
@@ -405,7 +434,7 @@
       "./img-url-checker.png"
     ],
     "img": "./img-url-checker.png",
-    "skillIds": [4, 6, 7, 25]
+    "skillIds": [4, 6, 7, 25, 33, 34, 8, 9, 16, 10]
   },
   {
     "id": 5,
@@ -424,7 +453,7 @@
     "endDate": "2025-01-01",
     "status": "COMPLETED",
     "img": "https://cdn.pixabay.com/photo/2012/05/07/18/57/blog-49006_1280.png",
-    "skillIds": [4, 6, 7, 12]
+    "skillIds": [4, 6, 7, 12, 8, 10]
   },
   
   {
@@ -438,13 +467,13 @@
       "Project Service for project management",
       "Independent services communicating with each other"
     ],
-    "technology": "Spring Boot, API Gateway, MySQL",
+    "technology": "Java,Spring Boot, MySQL",
     "githubLink": "https://github.com/nguyentrungtinh2003/microservices-platform",
     "startDate": "2025-11-01",
     "endDate": "",
     "status": "IN_PROGRESS",
     "img": "./microservice.png",
-    "skillIds": [6, 7, 12]
+    "skillIds": [6, 7, 12, 10]
   }
 ]
 }

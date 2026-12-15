@@ -84,7 +84,7 @@ export default function HeroSection() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/nguyen-trung-tinh-513a70337/"
+                href="https://www.linkedin.com/in/nguyentrungtinh2003/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-decoration-none"

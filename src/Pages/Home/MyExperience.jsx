@@ -78,9 +78,9 @@ export default function Experience() {
                       const skill = skillMap.get(id);
                       if (!skill) return null;
                       return (
-                        <span
+                        <button
                           key={id}
-                          className="badge rounded-pill border border-warning text-warning d-flex align-items-center gap-2 px-3 py-2"
+                          className="btn btn-outline-warning rounded-pill border border-warning d-flex align-items-center gap-2 px-3 py-2"
                         >
                           {skill.img && (
                             <img
@@ -90,7 +90,7 @@ export default function Experience() {
                             />
                           )}
                           {skill.name}
-                        </span>
+                        </button>
                       );
                     })}
                   </div>
