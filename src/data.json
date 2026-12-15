@@ -69,6 +69,65 @@
   "skillIds": [31,21,32]
 }
   ],
+  
+  "certifications": [
+    {
+      "id": 1,
+      "name": "Oracle APEX Cloud Developer Professional",
+      "issuer": "Oracle",
+      "type": "certification",
+      "date": "2025",
+      "image": "/img-oracle.png",
+      "verifyUrl": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=848522D0F11867D7E51214C8959FDBE478D2D72BBD7C4CE3237DCB767A4F4146",
+      "description": "An Oracle APEX Cloud Developer Professional certification signifies practical expertise and in-depth knowledge in designing, developing, and deploying Oracle APEX applications. Professionals with this certification are skilled in creating modern, secure, scalable, AI-powered enterprise applications equipped with world-class features, deployable both in the cloud and on-premises. This certification assesses a candidate’s comprehensive understanding of low-code application development using Oracle APEX. It also validates their ability to utilize APEX’s advanced capabilities, including Generative AI, to deliver innovative solutions tailored to diverse business requirements. Earning this certification demonstrates proficiency in building robust, user-focused applications that effectively solve real-world challenges.",
+      "skillIds": []
+    },
+    {
+      "id": 2,
+      "name": "Relational to Document Model (on-demand)",
+      "issuer": "MongoDB University",
+      "type": "badge",
+      "date": "2025",
+      "image": "/img-mongo-relational-model.jpg",
+      "verifyUrl": "https://www.credly.com/badges/ba573c54-fcf8-4ff0-a997-ae2ae6adfe17/public_url",
+      "description": "Model for Workloads: Map the relational model to the document model and apply the MongoDB methodology to data modeling.Design Relationships: Model different types of data relationships and apply them to a sample application. Validate Schemas: Use MongoDB's schema validation feature to enforce predefined rules for documents in an application.",
+      "skillIds": []
+    },
+
+    {
+      "id": 3,
+      "name": "Schema Design Patterns and Antipatterns (on-demand)",
+      "issuer": "MongoDB University",
+      "type": "badge",
+      "date": "2025",
+      "image": "/img-mongo-schema-design-patterns.jpg",
+      "verifyUrl": "https://www.credly.com/badges/32a5c2d1-5a6a-45d4-befe-5452f1af5444/public_url",
+      "description": "Apply Schema Design Patterns: Define common schema design patterns such as the inheritance pattern, computed pattern, and extended reference pattern, and understand how and when to apply them.Identify Anti-patterns: Identify antipatterns such as unbounded arrays and bloated documents and understand how to avoid them.",
+      "skillIds": []
+    },
+    {
+      "id": 4,
+      "name": "Advanced Schema Patterns and Antipatterns (on-demand)",
+      "issuer": "MongoDB University",
+      "type": "badge",
+      "date": "2025",
+      "image": "/img-mongo-advanced-schema-design.jpg",
+      "verifyUrl": "https://www.credly.com/badges/ee6026f2-155c-4510-b135-f4cab5fb2d8f/public_url",
+      "description": "Apply Advanced Schema Design Patterns: Implement advanced schema design patterns, such as the approximation pattern and schema versioning pattern.Manage Database Schema Lifecycle: Update your schema and migrate your application to the new schema without any downtime.Identify Advanced Anti-patterns: Identify and avoid antipatterns that impact performance such as a massive number of collections, unnecessary indexes, data normalization, and case sensitivity.",
+      "skillIds": []
+    },
+    {
+      "id": 5,
+      "name": "Mendix Rapid Developer",
+      "issuer": "Mendix",
+      "type": "certification",
+      "date": "2026",
+      "image": "/img-mendix.jpg",
+      "verifyUrl": "",
+      "description": "Developed Mendix apps with domain models, microflows and pages.",
+      "skillIds": []
+    }
+  ],
 "skills": [
   {
     "id": 1,
@@ -372,7 +431,7 @@
       "Real-time chat between users",
       "Blog section where learners share what they have learned",
       "Ranking system based on user points",
-      "Online code editor integrated with the Judge API"
+      "Online code editor integrated with the Judge0 API"
     ],
     "technology": "React, Spring Boot, PostgreSQL, WebSocket, VNPay Sandbox, Judge0 API",
     "githubLink": "https://github.com/nguyentrungtinh2003/online_learning_management_system_frontend,https://github.com/nguyentrungtinh2003/online_learning_management_system_backend",

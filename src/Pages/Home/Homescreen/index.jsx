@@ -6,6 +6,7 @@ import HeroSection from "../HeroSection";
 import MyExperience from "../MyExperience";
 import MyPortfolio from "../MyPortfolio";
 import MySkills from "../MySkills";
+import MyCertifications from "../MyCertifications";
 import Testimonial from "../Testimonials";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
       <MyExperience />
       <MySkills />
       <MyPortfolio />
+      <MyCertifications />
       {/* <Testimonial />  */}
       {/* <ContactMe /> */}
       {/* <SendEmailForm /> */}
