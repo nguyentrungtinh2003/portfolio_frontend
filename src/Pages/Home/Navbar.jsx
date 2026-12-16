@@ -85,6 +85,7 @@ function Navbar() {
                 { label: "Experiences", to: "MyExperience" },
               { label: "Skills", to: "MySkills" },
               { label: "Projects", to: "MyProjects" },
+              { label: "Certifications", to: "MyCertifications" },
             ].map((item, i) => (
               <li key={i} className="nav-item">
                 <Link

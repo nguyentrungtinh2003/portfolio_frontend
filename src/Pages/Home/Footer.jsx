@@ -29,6 +29,7 @@ function Footer() {
               { to: "MyExperience", label: "Experiences" },
               { to: "MySkills", label: "Skills" },
               { to: "MyProjects", label: "Projects" },
+              { to: "MyCertifications", label: "Certifications" },
             ].map((item, index) => (
               <li key={index} className="mb-2">
                 <Link

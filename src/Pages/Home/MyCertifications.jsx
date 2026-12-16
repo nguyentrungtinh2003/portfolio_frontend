@@ -1,9 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import data from "../../data.json";
 
 const skillMap = new Map(data.skills.map((s) => [s.id, s]));
 
-// type trong data.json: "certification" | "badge" | "completion"
 const TYPE_LABEL = {
   certification: "Certification",
   badge: "Skill badge",
@@ -17,9 +16,186 @@ const FILTERS = [
   { key: "completion", label: "Courses" },
 ];
 
+const clamp2 = {
+  display: "-webkit-box",
+  WebkitLineClamp: 2,
+  WebkitBoxOrient: "vertical",
+  overflow: "hidden",
+};
+
+function TypeBadge({ type }) {
+  return (
+    <span
+      className={`badge ${
+        type === "certification"
+          ? "bg-warning text-dark"
+          : "border border-warning text-warning"
+      }`}
+    >
+      {TYPE_LABEL[type] ?? type}
+    </span>
+  );
+}
+
+function SkillTags({ ids = [] }) {
+  const skills = ids.map((id) => skillMap.get(id)).filter(Boolean);
+  if (!skills.length) return null;
+  return (
+    <div className="d-flex flex-wrap gap-2">
+      {skills.map((s) => (
+        <span
+          key={s.id}
+          className="badge rounded-pill border border-warning text-warning d-flex align-items-center gap-1 px-2 py-1"
+        >
+          {s.img && <img src={s.img} alt="" style={{ width: 18, height: 18 }} />}
+          {s.name}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function VerifyLink({ url, className = "" }) {
+  if (!url) return null;
+  return (
+    <a
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`btn btn-sm btn-outline-warning rounded-pill px-3 ${className}`}
+    >
+      Verify Credential
+    </a>
+  );
+}
+
+function CertCard({ cert, onOpen }) {
+  return (
+    <div className="card h-100 bg-secondary bg-opacity-25 border-0 border-start border-warning border-4 shadow">
+      <div className="card-body p-4 d-flex flex-column gap-3">
+        <div className="d-flex align-items-center gap-3">
+          {cert.image && (
+            <img
+              src={cert.image}
+              alt={cert.name}
+              className="bg-white rounded p-1 flex-shrink-0"
+              style={{ width: 80, height: 80, objectFit: "contain" }}
+            />
+          )}
+          <div>
+            <h5 className="fw-bold text-warning mb-1">{cert.name}</h5>
+            <h6 className="text-light mb-0">{cert.issuer}</h6>
+          </div>
+        </div>
+
+        <div className="d-flex flex-wrap align-items-center gap-2">
+          <TypeBadge type={cert.type} />
+          {cert.date && (
+            <span className="text-light small">Issued {cert.date}</span>
+          )}
+        </div>
+
+        {cert.description && (
+          <p className="text-light small mb-0" style={clamp2}>
+            {cert.description}
+          </p>
+        )}
+
+        <SkillTags ids={cert.skillIds} />
+
+        <div className="mt-auto d-flex flex-wrap gap-2 pt-1">
+          <button
+            className="btn btn-sm btn-warning rounded-pill px-3"
+            onClick={() => onOpen(cert)}
+          >
+            View Details
+          </button>
+          <VerifyLink url={cert.verifyUrl} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function CertModal({ cert, onClose }) {
+  useEffect(() => {
+    const onKey = (e) => e.key === "Escape" && onClose();
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [onClose]);
+
+  return (
+    <div
+      className="modal d-block"
+      style={{ background: "rgba(0,0,0,0.85)", overflowY: "auto" }}
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={cert.name}
+    >
+      <div
+        className="modal-dialog modal-dialog-centered modal-lg"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="modal-content bg-dark text-white border border-warning">
+          <div className="modal-header border-secondary">
+            <div>
+              <h5 className="modal-title fw-bold text-warning">{cert.name}</h5>
+              <div className="text-light small">{cert.issuer}</div>
+            </div>
+            <button
+              type="button"
+              className="btn-close btn-close-white"
+              aria-label="Close"
+              onClick={onClose}
+            />
+          </div>
+
+          <div className="modal-body d-flex flex-column gap-3">
+            {cert.image && (
+              <img
+                src={cert.image}
+                alt={cert.name}
+                className="bg-white rounded p-2 mx-auto"
+                style={{ maxWidth: "100%", maxHeight: 360, objectFit: "contain" }}
+              />
+            )}
+
+            <div className="d-flex flex-wrap align-items-center gap-2">
+              <TypeBadge type={cert.type} />
+              {cert.date && (
+                <span className="text-light small">Issued {cert.date}</span>
+              )}
+            </div>
+
+            {cert.description && (
+              <p className="text-light mb-0" style={{ whiteSpace: "pre-line" }}>
+                {cert.description}
+              </p>
+            )}
+
+            <SkillTags ids={cert.skillIds} />
+          </div>
+
+          <div className="modal-footer border-secondary">
+            <VerifyLink url={cert.verifyUrl} />
+            <button className="btn btn-sm btn-warning rounded-pill px-3" onClick={onClose}>
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function MyCertifications() {
-  const [preview, setPreview] = useState(null); // ảnh đang phóng to
   const [filter, setFilter] = useState("all");
+  const [selected, setSelected] = useState(null);
 
   const list = data.certifications.filter(
     (c) => filter === "all" || c.type === filter
@@ -32,7 +208,6 @@ export default function MyCertifications() {
           Certifications &amp; Badges
         </h1>
 
-        {/* Bộ lọc theo loại */}
         <div className="d-flex flex-wrap justify-content-center gap-2 mb-5">
           {FILTERS.map((f) => (
             <button
@@ -52,94 +227,7 @@ export default function MyCertifications() {
             <div className="row g-4">
               {list.map((cert) => (
                 <div key={cert.id} className="col-12 col-md-6">
-                  <div className="card h-100 bg-secondary bg-opacity-25 border-0 border-start border-warning border-4 shadow">
-                    <div className="card-body p-4 d-flex flex-column">
-                      {/* Header: ảnh badge + tên + nơi cấp */}
-                      <div className="d-flex align-items-center gap-3 mb-3">
-                        {cert.image && (
-                          <img
-                            src={cert.image}
-                            alt={cert.name}
-                            className="bg-white rounded p-1 flex-shrink-0"
-                            style={{
-                              width: 96,
-                              height: 96,
-                              objectFit: "contain",
-                              cursor: "zoom-in",
-                            }}
-                            onClick={() => setPreview(cert.image)}
-                          />
-                        )}
-                        <div>
-                          <h5 className="fw-bold text-warning mb-1">
-                            {cert.name}
-                          </h5>
-                          <h6 className="text-light mb-0">{cert.issuer}</h6>
-                        </div>
-                      </div>
-
-                      {/* Loại + ngày cấp */}
-                      <div className="d-flex flex-wrap align-items-center gap-2 mb-3">
-                        <span
-                          className={`badge ${
-                            cert.type === "certification"
-                              ? "bg-warning text-dark"
-                              : "border border-warning text-warning"
-                          }`}
-                        >
-                          {TYPE_LABEL[cert.type] ?? cert.type}
-                        </span>
-                        {cert.date && (
-                          <span className="text-light small">
-                            Issued {cert.date}
-                          </span>
-                        )}
-                      </div>
-
-                      {cert.description && (
-                        <p className="text-light">{cert.description}</p>
-                      )}
-
-                      {/* Skills (tùy chọn) */}
-                      {cert.skillIds?.length > 0 && (
-                        <div className="d-flex flex-wrap gap-2 mb-3">
-                          {cert.skillIds.map((id) => {
-                            const skill = skillMap.get(id);
-                            if (!skill) return null;
-                            return (
-                              <span
-                                key={id}
-                                className="badge rounded-pill border border-warning text-warning d-flex align-items-center gap-1 px-2 py-1"
-                              >
-                                {skill.img && (
-                                  <img
-                                    src={skill.img}
-                                    alt={skill.name}
-                                    style={{ width: 18, height: 18 }}
-                                  />
-                                )}
-                                {skill.name}
-                              </span>
-                            );
-                          })}
-                        </div>
-                      )}
-
-                      {/* Link xác thực */}
-                      {cert.verifyUrl && (
-                        <div className="mt-auto pt-2">
-                          <a
-                            href={cert.verifyUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="btn btn-outline-warning rounded-pill px-3"
-                          >
-                            Verify credential
-                          </a>
-                        </div>
-                      )}
-                    </div>
-                  </div>
+                  <CertCard cert={cert} onOpen={setSelected} />
                 </div>
               ))}
 
@@ -153,20 +241,8 @@ export default function MyCertifications() {
         </div>
       </div>
 
-      {/* Lightbox phóng to ảnh */}
-      {preview && (
-        <div
-          onClick={() => setPreview(null)}
-          className="position-fixed top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center"
-          style={{ background: "rgba(0,0,0,0.85)", zIndex: 1050, cursor: "zoom-out" }}
-        >
-          <img
-            src={preview}
-            alt="Preview"
-            className="rounded shadow bg-white p-2"
-            style={{ maxWidth: "90%", maxHeight: "90%" }}
-          />
-        </div>
+      {selected && (
+        <CertModal cert={selected} onClose={() => setSelected(null)} />
       )}
     </section>
   );
