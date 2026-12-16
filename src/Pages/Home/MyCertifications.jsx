@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import data from "../../data.json";
+import {FaEye, FaCheckCircle} from "react-icons/fa";
 
 const skillMap = new Map(data.skills.map((s) => [s.id, s]));
 
@@ -30,7 +31,7 @@ function TypeBadge({ type }) {
         type === "certification"
           ? "bg-warning text-dark"
           : "border border-warning text-warning"
-      }`}
+          } rounded-pill`}
     >
       {TYPE_LABEL[type] ?? type}
     </span>
@@ -62,9 +63,9 @@ function VerifyLink({ url, className = "" }) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`btn btn-sm btn-outline-warning rounded-pill px-3 ${className}`}
+      className={`btn btn-sm btn-outline-success rounded-pill px-3 ${className}`}
     >
-      Verify Credential
+      <FaCheckCircle /> Verify Credential
     </a>
   );
 }
@@ -105,10 +106,10 @@ function CertCard({ cert, onOpen }) {
 
         <div className="mt-auto d-flex flex-wrap gap-2 pt-1">
           <button
-            className="btn btn-sm btn-warning rounded-pill px-3"
+            className="btn btn-sm btn-outline-light rounded-pill px-3"
             onClick={() => onOpen(cert)}
           >
-            View Details
+            <FaEye /> View Details
           </button>
           <VerifyLink url={cert.verifyUrl} />
         </div>

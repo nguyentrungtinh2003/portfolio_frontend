@@ -120,7 +120,7 @@ export default function MyPortfolio() {
             return (
               <div key={item.id ?? index} className="col">
                 <div
-                  className="card h-100 bg-black text-warning border-0 shadow-lg rounded-4 overflow-hidden"
+                  className="card h-100 bg-dark text-warning border-0 shadow-lg rounded-4 overflow-hidden"
                   role="button"
                   style={{ cursor: "pointer", transition: "transform 0.3s ease" }}
                   onClick={() => setSelected(item)}
@@ -244,7 +244,7 @@ export default function MyPortfolio() {
         centered
         size="lg"
         scrollable
-        contentClassName="bg-black text-warning border border-warning rounded-4"
+        contentClassName="bg-dark text-warning border border-warning rounded-4"
       >
         {selected &&
           (() => {

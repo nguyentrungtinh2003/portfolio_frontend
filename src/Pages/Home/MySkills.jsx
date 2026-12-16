@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import APISkill from "../APISkill";
 import { Badge, Modal } from "react-bootstrap";
+import {FaEye} from "react-icons/fa";
 
 export default function MySkills() {
   const [skills, setSkills] = useState(null);
@@ -50,7 +51,7 @@ export default function MySkills() {
           {skills.map((skill, index) => (
             <div key={index} className="col-12 col-sm-6 col-lg-3">
               <div
-                className="card h-100 border-0 shadow-sm rounded-4 bg-black text-warning"
+                className="card h-100 border-0 shadow-sm rounded-4 bg-dark text-warning"
                 style={{
                   cursor: "pointer",
                   transition: "transform 0.3s ease, box-shadow 0.3s ease",
@@ -77,8 +78,8 @@ export default function MySkills() {
                   <h5 className="card-title fw-bold mb-2">
                     {skill.name || "No Name"}
                   </h5>
-                  <button className="btn btn-outline-warning px-3 py-2 rounded-pill">
-                    View Details
+                  <button className="btn btn-outline-light px-3 py-2 rounded-pill">
+                    <FaEye /> View Details
                   </button>
                 </div>
               </div>
@@ -92,7 +93,7 @@ export default function MySkills() {
         show={!!selected}
         onHide={() => setSelected(null)}
         centered
-        contentClassName="bg-black text-warning border border-warning rounded-4"
+        contentClassName="bg-dark text-warning border border-warning rounded-4"
       >
         {selected && (
           <>
