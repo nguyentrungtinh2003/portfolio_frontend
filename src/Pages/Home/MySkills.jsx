@@ -79,7 +79,7 @@ export default function MySkills() {
                     {skill.name || "No Name"}
                   </h5>
                   <button className="btn btn-outline-light px-3 py-2 rounded-pill">
-                    <FaEye /> View Details
+                    <FaEye /> View
                   </button>
                 </div>
               </div>

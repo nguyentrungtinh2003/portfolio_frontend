@@ -227,7 +227,7 @@ export default function MyPortfolio() {
                         setSelected(item);
                       }}
                     >
-                      <FaEye size={14} /> View Details
+                      <FaEye size={14} /> View
                     </button>
                   </div>
                 </div>

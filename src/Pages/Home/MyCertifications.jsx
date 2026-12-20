@@ -65,7 +65,7 @@ function VerifyLink({ url, className = "" }) {
       rel="noopener noreferrer"
       className={`btn btn-sm btn-outline-success rounded-pill px-3 ${className}`}
     >
-      <FaCheckCircle /> Verify Credential
+      <FaCheckCircle /> Verify
     </a>
   );
 }
@@ -109,7 +109,7 @@ function CertCard({ cert, onOpen }) {
             className="btn btn-sm btn-outline-light rounded-pill px-3"
             onClick={() => onOpen(cert)}
           >
-            <FaEye /> View Details
+            <FaEye /> View
           </button>
           <VerifyLink url={cert.verifyUrl} />
         </div>
@@ -184,7 +184,7 @@ function CertModal({ cert, onClose }) {
 
           <div className="modal-footer border-secondary">
             <VerifyLink url={cert.verifyUrl} />
-            <button className="btn btn-sm btn-warning rounded-pill px-3" onClick={onClose}>
+            <button className="btn btn-sm btn-outline-warning rounded-pill px-3" onClick={onClose}>
               Close
             </button>
           </div>
