@@ -62,7 +62,7 @@ export default function Experience() {
                           <button
                           type="button"
                             key={id}
-                            className="btn btn-outline-warning rounded-pill d-flex align-items-center gap-2 px-3 py-2"
+                            className="btn btn-outline-warning rounded-pill d-flex align-items-center gap-2 px-2 py-2"
                          
                           >
                             {skill.img && (

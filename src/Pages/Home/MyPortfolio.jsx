@@ -203,7 +203,7 @@ export default function MyPortfolio() {
                         <FaExternalLinkAlt size={12} /> Live Demo
                       </a>
                     )}
-                    {links.map((link, i) => (
+                    {/* {links.map((link, i) => (
                       <a
                         key={i}
                         href={link}
@@ -214,7 +214,7 @@ export default function MyPortfolio() {
                       >
                         <FaGithub size={14} /> {githubLabel(link)}
                       </a>
-                    ))}
+                    ))} */}
                     {links.length === 0 && !item.demoLink && (
                       <span className="small text-secondary d-flex align-items-center gap-1 me-auto">
                         <FaLock size={12} /> Private / company project
@@ -387,7 +387,7 @@ export default function MyPortfolio() {
                       rel="noopener noreferrer"
                       className="btn btn-outline-light rounded-pill d-flex align-items-center gap-2"
                     >
-                      <FaGithub size={18} /> {githubLabel(link)}
+                      <FaGithub size={14} /> {githubLabel(link)}
                     </a>
                   ))}
                   {links.length === 0 && !selected.demoLink && (

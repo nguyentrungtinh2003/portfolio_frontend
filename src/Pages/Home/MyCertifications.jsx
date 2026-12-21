@@ -64,8 +64,8 @@ function VerifyLink({ url, className = "" }) {
       target="_blank"
       rel="noopener noreferrer"
       className={`btn btn-sm btn-outline-success rounded-pill px-3 ${className}`}
-    >
-      <FaCheckCircle /> Verify
+     >
+      <FaCheckCircle size={14} /> Verify
     </a>
   );
 }
@@ -111,7 +111,7 @@ function CertCard({ cert, onOpen }) {
           >
             <FaEye /> View
           </button>
-          <VerifyLink url={cert.verifyUrl} />
+          {/* <VerifyLink url={cert.verifyUrl} /> */}
         </div>
       </div>
     </div>
